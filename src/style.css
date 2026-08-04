@@ -28,7 +28,7 @@ form {
   border-radius: 4px;
 }
 .submit-button {
-  background-color: #e4a7e4;
+  background-color: #e8b8f2;
   color: rgb(15, 13, 13);
   margin-top: 10px;
   padding: 10px 20px;
@@ -37,7 +37,7 @@ form {
   cursor: pointer;
 }
 .submit-button:hover {
-  background-color: #a0458e;
+  background-color: #9b669e;
 }
 .poem {
   display: block;
