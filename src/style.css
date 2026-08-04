@@ -1,0 +1,62 @@
+body {
+  background: linear-gradient(135deg, #e6e6fa 0%, rgba(255, 170, 92, 0.5));
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+h1 {
+  font-weight: bold;
+  font-size: 3rem;
+  line-height: 1.5;
+  text-align: center;
+}
+form {
+  display: block;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 25px;
+  border: 2px solid rgba(237, 202, 241, 0.5);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+.input-field {
+  width: 500px;
+  padding: 10px;
+  margin: 10px 0;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+}
+.submit-button {
+  background-color: #e4a7e4;
+  color: rgb(15, 13, 13);
+  margin-top: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.submit-button:hover {
+  background-color: #a0458e;
+}
+.poem {
+  display: block;
+  text-align: center;
+  max-width: 600px;
+  width: 100%;
+  margin: 20px auto;
+  padding: 25px;
+  border: 2px solid rgba(237, 202, 241, 0.5);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+footer {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #555;
+  text-align: center;
+}
+a {
+  color: #5f185f;
+  text-decoration: none;
+}
