@@ -1,6 +1,10 @@
 body {
   background: linear-gradient(135deg, #e6e6fa 0%, rgba(255, 170, 92, 0.5));
   font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100dvh;
+  margin: 0;
 }
 h1 {
   font-weight: bold;
@@ -26,6 +30,7 @@ form {
   box-sizing: border-box;
   border: 2px solid #ccc;
   border-radius: 4px;
+  font-size: 16px;
 }
 .submit-button {
   background-color: #e8b8f2;
@@ -35,12 +40,15 @@ form {
   border: none;
   border-radius: 4px;
   cursor: pointer;
+  font-size: 16px;
 }
 .submit-button:hover {
   background-color: #9b669e;
 }
 .poem {
   display: block;
+  font-size: 20px;
+  line-height: 1.6;
   text-align: center;
   max-width: 600px;
   width: 100%;
@@ -52,6 +60,7 @@ form {
 }
 footer {
   margin-top: 20px;
+  margin-bottom: 20px;
   font-size: 18px;
   color: #555;
   text-align: center;
